@@ -135,14 +135,18 @@
               <img src="./images/product-1.jpg" alt="" />
               <div>
                 <p>Bambi Print Mini Backpack</p>
-                <span>Price: $500.00</span>
+                <span >Price: $<span id="item_price1">500</span>.00</span>
                 <br />
                 <a href="#">remove</a>
               </div>
             </div>
           </td>
-          <td><input type="number" value="1" min="1" /></td>
-          <td>$50.00</td>
+          <td class="d-flex">
+            <button onclick="incr1()" type="button" style="height: 50px; width: 50px;" >+</button>
+<h4 value="1" min="1" id="item_count1" style="height: 50px; width: 50px; text-align: center; margin-top: 20px;" >1</h4>
+            <button onclick="decr1()" type="button" style="height: 50px; width: 50px; text-align: center;">-</button>
+</td>
+          <td>$<span id="item1">500</span>.00</td>
         </tr>
         <tr>
           <td>
@@ -150,14 +154,17 @@
               <img src="./images/product-2.jpg" alt="" />
               <div>
                 <p>Bambi Print Mini Backpack</p>
-                <span>Price: $900.00</span>
+                <span >Price: $<span id="item_price2">200</span>.00</span>
                 <br />
                 <a href="#">remove</a>
               </div>
             </div>
-          </td>
-          <td><input type="number" value="1" min="1" /></td>
-          <td>$90.00</td>
+           <td class="d-flex">
+            <button onclick="incr2()" type="button" style="height: 50px; width: 50px;" >+</button>
+<h4 value="1" min="1" id="item_count2" style="height: 50px; width: 50px; text-align: center; margin-top: 20px;" >1</h4>
+            <button onclick="decr2()" type="button" style="height: 50px; width: 50px; text-align: center;">-</button>
+</td>
+          <td>$<span id="item2">200</span>.00</td>
         </tr>
         <tr>
           <td>
@@ -165,14 +172,17 @@
               <img src="./images/product-3.jpg" alt="" />
               <div>
                 <p>Bambi Print Mini Backpack</p>
-                <span>Price: $700.00</span>
+                <span >Price: $<span id="item_price3">300</span>.00</span>
                 <br />
                 <a href="#">remove</a>
               </div>
             </div>
-          </td>
-          <td><input type="number" value="1" min="1" /></td>
-          <td>$60.00</td>
+         <td class="d-flex">
+            <button onclick="incr3()" type="button" style="height: 50px; width: 50px;" >+</button>
+<h4 value="1" min="1" id="item_count3" style="height: 50px; width: 50px; text-align: center; margin-top: 20px;" >1</h4>
+            <button onclick="decr3()" type="button" style="height: 50px; width: 50px; text-align: center;">-</button>
+</td>
+          <td>$<span id="item3">300</span>.00</td>
         </tr>
         <tr>
           <td>
@@ -180,14 +190,17 @@
               <img src="./images/product-4.jpg" alt="" />
               <div>
                 <p>Bambi Print Mini Backpack</p>
-                <span>Price: $600.00</span>
+                <span >Price: $<span id="item_price4">600</span>.00</span>
                 <br />
                 <a href="#">remove</a>
               </div>
             </div>
-          </td>
-          <td><input type="number" value="1" min="1" /></td>
-          <td>$60.00</td>
+          <td class="d-flex">
+            <button onclick="incr4()" type="button" style="height: 50px; width: 50px;" >+</button>
+<h4 value="1" min="1" id="item_count4" style="height: 50px; width: 50px; text-align: center; margin-top: 20px;" >1</h4>
+            <button onclick="decr4()" type="button" style="height: 50px; width: 50px; text-align: center;">-</button>
+</td>
+          <td>$<span id="item4">600</span>.00</td>
         </tr>
         <tr>
           <td>
@@ -195,14 +208,17 @@
               <img src="./images/product-5.jpg" alt="" />
               <div>
                 <p>Bambi Print Mini Backpack</p>
-                <span>Price: $600.00</span>
+                <span >Price: $<span id="item_price5">400</span>.00</span>
                 <br />
                 <a href="#">remove</a>
               </div>
             </div>
-          </td>
-          <td><input type="number" value="1" min="1" /></td>
-          <td>$60.00</td>
+          <td class="d-flex">
+            <button onclick="incr5()" type="button" style="height: 50px; width: 50px;" >+</button>
+<h4 value="1" min="1" id="item_count5" style="height: 50px; width: 50px; text-align: center; margin-top: 20px;" >1</h4>
+            <button onclick="decr5()" type="button" style="height: 50px; width: 50px; text-align: center;">-</button>
+</td>
+          <td>$<span id="item5">400</span>.00</td>
         </tr>
       </table>
 
@@ -210,7 +226,7 @@
         <table>
           <tr>
             <td>Subtotal</td>
-            <td>$200</td>
+            <td id="subtotal">$200</td>
           </tr>
           <tr>
             <td>Tax</td>
@@ -259,19 +275,18 @@
             <span>
               <i class="fas fa-map-marker-alt"></i>
             </span>
-            42 Dream House, Dreammy street, 7131 Dreamville, USA
-          </div>
+Bangalore, Karnataka          </div>
           <div>
             <span>
               <i class="far fa-envelope"></i>
             </span>
-            company@gmail.com
+            greenbasket@gmail.com
           </div>
           <div>
             <span>
               <i class="fas fa-phone"></i>
             </span>
-            456-456-4512
+            96188xxxxx
           </div>
           <div class="payment-methods">
             <img src="./images/payment.png" alt="">
